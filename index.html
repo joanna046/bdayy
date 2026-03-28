@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Broooo!</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Outfit:wght@400;600;800&family=Quicksand:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Hero / Intro -->
+    <header class="hero">
+        <h1 class="hero-title">Happy Birthday Brooo!</h1>
+        <p class="hero-subtitle">A little trip down memory lane...</p>
+        <div class="scroll-indicator">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5v14M19 12l-7 7-7-7" />
+            </svg>
+        </div>
+    </header>
+
+    <!-- SECTION 1: Memory Timeline -->
+    <section id="timeline-section" class="section">
+        <h2 class="section-title">Our Memories</h2>
+        <div class="timeline">
+            <!-- Timeline Line -->
+            <div class="timeline-line"></div>
+
+            <!-- Timeline Items Container -->
+            <div id="timeline-container">
+                <!-- Javascript will inject timeline items here so you can easily edit them in script.js -->
+            </div>
+        </div>
+
+        <div class="unlock-container">
+            <button id="unlock-quiz-btn" class="primary-btn">Unlock Surprise Quiz ✨</button>
+        </div>
+    </section>
+
+    <!-- SECTION 2: Interactive Quiz (Hidden by default) -->
+    <section id="quiz-section" class="section hidden">
+        <div class="quiz-container block-card">
+            <h2 class="section-title">Sister Trivia!</h2>
+            <p class="quiz-status">Let's see how well you know us...</p>
+
+            <div id="quiz-content">
+                <h3 id="question-text" class="question-text">Loading question...</h3>
+                <div id="answers-container" class="answers-grid">
+                    <!-- Javascript injects buttons here -->
+                </div>
+            </div>
+
+            <div id="quiz-feedback" class="quiz-feedback hidden">
+                <!-- Feedback message (Correct/Incorrect) -->
+            </div>
+
+            <div class="score-display">
+                Score: <span id="current-score">0</span> / <span id="total-questions">0</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: Final Surprise Message (Hidden by default) -->
+    <section id="surprise-section" class="section hidden">
+        <div class="message-card block-card">
+            <h1 class="surprise-title gradient-text">Happy Birthday, <span id="sister-name">Juu</span>! 🎉
+            </h1>
+
+            <div class="letter-content">
+                <p>Dear <span id="sister-name-letter">Ju</span>,</p>
+
+                <p>
+                    Finished the quiz, I hope you got out of it. Itna aasaan quiz bhi naa ho paye tho lanat hai aap pe.
+                    Okayy now moving on to the main point.
+                </p>
+
+                <p>
+                    Janam din ki hardik shubkamanaye aapkoo vo bhi 28th birthdayy. Are meri bachi badi ho gayi.
+                </p>
+
+                <p>
+                    Bro, I hope you have the most amazing birthday ever and I wish that you never feel lonely and have
+                    everything you wanted in your life come true.
+                </p>
+
+                <p>
+                    You have always asked why I copy you or why I try to imitate you — it's because I feel that your
+                    personality is great. I have always wanted to become like you.
+                </p>
+
+                <p>
+                    You are the most kind, compassionate, sociable person I have ever seen. Never think that you are
+                    ever lonely in your life because I, amma, achacha are always there for you.
+                </p>
+                <p>Have the most amazing birthday ever! I love you so much!</p>
+                <p class="signature">- Love, me 💕</p>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
